@@ -13,3 +13,7 @@ Berikut adalah rincian dari masing-masing komponennya:
 - **`localhost:5672`**: Ini menunjukkan alamat tujuan (*host*) dan gerbang (*port*) servernya. 
   - `localhost` berarti server RabbitMQ sedang berjalan di komputer lokal (komputermu sendiri). 
   - `5672` adalah nomor *port* standar yang didengarkan oleh RabbitMQ untuk komunikasi jalur AMQP.
+
+### Screenshot Simulation slow subscriber
+![Screenshot Simulation slow subscriber](image.png)
+Jumlah antrean (queue) bisa menumpuk karena terjadi ketidakseimbangan antara kecepatan Publish (pengiriman pesan oleh Publisher) dan kecepatan Consume (pemrosesan pesan oleh Subscriber), dimana kecepatan Publish lebih tinggi daripada kecepatan Consume
